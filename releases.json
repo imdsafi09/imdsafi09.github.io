@@ -1,0 +1,68 @@
+{
+  "latex-journal-editor": {
+    "files": {
+      "setup": "^LaTeXJournalEditor-[\\d.]+-setup\\.exe$",
+      "offline": "^LaTeXJournalEditor-[\\d.]+-offline-setup\\.exe$",
+      "portable": "^LaTeXJournalEditor-[\\d.]+-portable\\.zip$",
+      "offline-portable": "^LaTeXJournalEditor-[\\d.]+-offline-portable\\.zip$"
+    },
+    "version": "0.1.0",
+    "date": "2026-12-26",
+    "assets": {
+      "setup": {
+        "name": "LaTeXJournalEditor-0.1.0-setup.exe",
+        "size": 55328812,
+        "url": "https://github.com/imdsafi09/latex-journal-editor/releases/download/v0.1.0/LaTeXJournalEditor-0.1.0-setup.exe"
+      },
+      "offline": {
+        "name": "LaTeXJournalEditor-0.1.0-offline-setup.exe",
+        "size": 426487118,
+        "url": "https://github.com/imdsafi09/latex-journal-editor/releases/download/v0.1.0/LaTeXJournalEditor-0.1.0-offline-setup.exe"
+      },
+      "portable": {
+        "name": "LaTeXJournalEditor-0.1.0-portable.zip",
+        "size": 68579823,
+        "url": "https://github.com/imdsafi09/latex-journal-editor/releases/download/v0.1.0/LaTeXJournalEditor-0.1.0-portable.zip"
+      },
+      "offline-portable": {
+        "name": "LaTeXJournalEditor-0.1.0-offline-portable.zip",
+        "size": 564788198,
+        "url": "https://github.com/imdsafi09/latex-journal-editor/releases/download/v0.1.0/LaTeXJournalEditor-0.1.0-offline-portable.zip"
+      }
+    }
+  },
+  "folio-pdf-studio": {
+    "files": {
+      "setup": "^Folio-PDF-Studio-Setup-[\\d.]+\\.exe$",
+      "portable": "^Folio-PDF-Studio-Portable.*\\.exe$"
+    },
+    "version": "1.5.0",
+    "date": "2026-12-04",
+    "assets": {
+      "setup": {
+        "name": "Folio-PDF-Studio-Setup-1.5.0.exe",
+        "size": 65190743,
+        "url": "https://github.com/imdsafi09/folio-pdf-studio/releases/download/v1.5.0/Folio-PDF-Studio-Setup-1.5.0.exe"
+      },
+      "portable": {
+        "name": "Folio-PDF-Studio-Portable.exe",
+        "size": 85452258,
+        "url": "https://github.com/imdsafi09/folio-pdf-studio/releases/download/v1.5.0/Folio-PDF-Studio-Portable.exe"
+      }
+    }
+  },
+  "clipharbor": {
+    "files": {
+      "setup": "^ClipHarbor-Setup-[\\d.]+\\.exe$"
+    },
+    "version": "1.4.0",
+    "date": "2026-12-04",
+    "assets": {
+      "setup": {
+        "name": "ClipHarbor-Setup-1.4.0.exe",
+        "size": 293397075,
+        "url": "https://github.com/imdsafi09/clipharbor/releases/download/v1.4.0/ClipHarbor-Setup-1.4.0.exe"
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robotics tools for ROS 2, robot models and SLAM – Imad Tools</title>
+  <meta name="description" content="Open-source robotics tools: robot CAD with URDF export, ROS 2 parameter checks and upgrades, LiDAR timing, camera poses and multi-robot SLAM tests.">
+  <link rel="canonical" href="https://imdsafi09.github.io/robotics.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Robotics tools for ROS 2, robot models and SLAM – Imad Tools">
+  <meta property="og:description" content="Open-source robotics tools: robot CAD with URDF export, ROS 2 parameter checks and upgrades, LiDAR timing, camera poses and multi-robot SLAM tests.">
+  <meta property="og:url" content="https://imdsafi09.github.io/robotics.html">
+  <meta property="og:image" content="https://imdsafi09.github.io/assets/img/roboforge.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/img/site-icon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="side">
+  <div class="side-top">
+    <a class="logo" href="index.html"><img src="assets/img/site-icon.svg" alt="" width="40" height="40"><span>Imad Tools</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav id="menu" aria-label="Main menu">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="download.html">Download</a></li>
+      </ul>
+      <h2>Desktop apps</h2>
+      <ul>
+      <li><a href="latex-journal-editor.html">LaTeX Journal Editor</a></li>
+      <li><a href="folio-pdf-studio.html">Folio PDF Studio</a></li>
+      <li><a href="clipharbor.html">ClipHarbor</a></li>
+      </ul>
+      <h2>Robotics</h2>
+      <ul>
+      <li><a href="robotics.html" aria-current="page">Robotics tools</a></li>
+      <li><a href="https://imdsafi09.github.io/frames-to-fetch/">Robotics course</a></li>
+      </ul>
+      <h2>More</h2>
+      <ul>
+      <li><a href="guides/index.html">Guides</a></li>
+      <li><a href="about.html">About</a></li>
+      </ul>
+    <button class="theme-btn" type="button">Light or dark</button>
+  </nav>
+</header>
+<div class="page">
+<main id="main">
+<section class="hero" style="padding-bottom:20px">
+  <div class="wrap">
+    <h1>Robotics tools</h1>
+    <p class="lead">Free, open-source tools for ROS 2, robot models, sensors and SLAM. They need Python 3.10 or newer. Copy the line into a terminal to install one.</p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <article class="tool" id="roboforge">
+      <div>
+        <h2>RoboForge Studio</h2>
+        <p>Robot CAD in your browser. Start from a template such as an arm, a wheeled robot or a quadruped, change its size, joints, motors and sensors, and check it in the MuJoCo simulator. Then export URDF, SDF, MJCF and STEP.</p><p>Models can also be made from a photo or a description. That part uses the Claude API with your own key, and sends your photo and text to Anthropic.</p>
+        <pre class="cmd">pip install roboforge-studio
+roboforge serve</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/roboforge">RoboForge Studio on GitHub</a> · <a href="https://github.com/imdsafi09/roboforge#install">Installers for Windows and Ubuntu</a></p>
+      </div>
+      <img src="assets/img/roboforge.webp" alt="RoboForge Studio playing the motion of a SCARA robot" loading="lazy" width="1040" height="650">
+    </article>
+    <article class="tool" id="sensordesk">
+      <div>
+        <h2>SensorDesk</h2>
+        <p>Shows three mistakes in robot data that nothing warns you about: camera poses stored the other way round, LiDAR point times that are off, and depth images that don't line up with the colour camera. It measures each one and says what is wrong in one sentence.</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/sensordesk
+sensordesk</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/sensordesk">SensorDesk on GitHub</a></p>
+      </div>
+      <img src="assets/img/sensordesk.webp" alt="SensorDesk comparing camera poses with the images" loading="lazy" width="1280" height="800">
+    </article>
+    <article class="tool plain" id="paramlint">
+      <div>
+        <h2>paramlint</h2>
+        <p>Checks ROS 2 parameter files before you launch: wrong types, values outside the limits, misspelled names and settings that were removed. Works for ros2_control and Nav2 on Humble, Jazzy, Kilted and Lyrical, and also compares the robot model, the controllers and MoveIt.</p>
+        <pre class="cmd">pip install paramlint
+paramlint config/robot.yaml --distro jazzy</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/paramlint">paramlint on GitHub</a></p>
+      </div>
+    </article>
+    <article class="tool plain" id="distrohop">
+      <div>
+        <h2>distrohop</h2>
+        <p>Moving a workspace from Humble to Jazzy, Kilted or Lyrical? distrohop lists what will break before you build, and fixes the simple cases for you. It doesn't need ROS on the computer.</p>
+        <pre class="cmd">pip install distrohop
+distrohop scan src --from humble --to jazzy</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/distrohop">distrohop on GitHub</a></p>
+      </div>
+    </article>
+    <article class="tool plain" id="scanclock">
+      <div>
+        <h2>scanclock</h2>
+        <p>Finds out from a short recording what a LiDAR's point times really mean: is the scan already motion-corrected, and is its time stamp early or late? It also prints the right settings for common SLAM programs.</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/scanclock
+scanclock check my_bag/</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/scanclock">scanclock on GitHub</a></p>
+      </div>
+    </article>
+    <article class="tool plain" id="whichpose">
+      <div>
+        <h2>whichpose</h2>
+        <p>Finds out from the images what a set of camera poses means: camera-to-world or world-to-camera, and which axes. It says so when the images can't tell.</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/whichpose
+whichpose check my_dataset/</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/whichpose">whichpose on GitHub</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="alt" id="multi-robot">
+  <div class="wrap">
+    <h2>Test SLAM without a team of robots</h2>
+    <p class="muted">Four small tools that work with ordinary ROS 2 recordings.</p>
+    <article class="tool" id="bag2fleet">
+      <div>
+        <h3>bag2fleet</h3>
+        <p>Cuts the recording of one robot into 2 to 10 robots that start at the same time and cross each other's paths.</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/bag2fleet
+bag2fleet my_bag -n 3</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/bag2fleet">bag2fleet on GitHub</a></p>
+      </div>
+      <img src="assets/img/bag2fleet.png" alt="One recording divided between three robots" class="chart" loading="lazy" width="1638" height="420">
+    </article>
+    <article class="tool" id="fleet-radio">
+      <div>
+        <h3>fleet-radio</h3>
+        <p>Puts a realistic radio between the robots, with limited range, walls, a shared channel and lost messages.</p>
+        <pre class="cmd">pip install "fleet-radio[bag] @ git+https://github.com/imdsafi09/fleet-radio"
+fleet-radio links radio.yaml</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/fleet-radio">fleet-radio on GitHub</a></p>
+      </div>
+      <img src="assets/img/fleet-radio.png" alt="Chart of when each pair of robots can talk" class="chart" loading="lazy" width="1170" height="358">
+    </article>
+    <article class="tool" id="fleet-score">
+      <div>
+        <h3>fleet-score</h3>
+        <p>Scores the result: is each robot right, and do their maps agree with each other?</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/fleet-score
+fleet-score truth my_run -o score</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/fleet-score">fleet-score on GitHub</a></p>
+      </div>
+      <img src="assets/img/fleet-score.png" alt="Paths of three robots compared with the true paths" class="chart" loading="lazy" width="1638" height="420">
+    </article>
+    <article class="tool" id="bag2fault">
+      <div>
+        <h3>bag2fault</h3>
+        <p>Makes damaged copies of a good recording, for example with a late clock, lost scans or a slipping wheel, so you can see what your SLAM can take.</p>
+        <pre class="cmd">pip install git+https://github.com/imdsafi09/bag2fault
+bag2fault my_bag --standard</pre>
+        <p class="small"><a href="https://github.com/imdsafi09/bag2fault">bag2fault on GitHub</a></p>
+      </div>
+      <img src="assets/img/bag2fault.png" alt="Error of a small SLAM program for six kinds of fault" class="chart" loading="lazy" width="1209" height="741">
+    </article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="https://github.com/imdsafi09">GitHub</a> <a href="about.html">About and contact</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms of use</a></p>
+    <p>Imad Tools is not connected with Microsoft, the LaTeX Project, Open Robotics or any publisher. Their names belong to them.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>

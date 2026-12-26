@@ -1,0 +1,96 @@
+<!--{"title": "ClipHarbor – Video &amp; audio download manager for Windows", "desc": "ClipHarbor is a desktop download manager for video and audio: queue, pause and resume, quality picker, MP3, browser button, and a Studio for publishing your own clips.", "theme": "theme-harbor", "main": "", "nav": "clipharbor.html"}-->
+  <section class="hero">
+    <div class="wrap app-hero">
+      <div>
+        <img class="icon" src="assets/img/clipharbor-icon.png" alt="ClipHarbor icon">
+        <h1>A real download manager for video and audio</h1>
+        <p class="lead">Paste a link or send it from your browser. ClipHarbor queues it, picks the quality you want and resumes if the connection drops.</p>
+        <div class="btn-row">
+          <a class="btn btn-harbor" href="#download">Download free</a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+        <ul class="badges">
+          <li>Windows 10 &amp; 11</li><li>Free</li><li>1,800+ sites</li><li>Browser button</li>
+        </ul>
+      </div>
+      <img class="shot" src="assets/img/screenshot-05-download-manager.png" alt="ClipHarbor download queue">
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Downloads that just work</h2>
+        <p class="muted">Built on the open-source yt-dlp engine, with a proper desktop app around it.</p>
+      </div>
+      <div class="features">
+        <div class="feature"><h3>Download queue</h3><p>Several downloads at once, with pause, resume, stop, retry and reordering. Partial files resume even after a restart.</p></div>
+        <div class="feature"><h3>Quality picker</h3><p>Choose 4K, 1080p, 720p and more with size estimates, or audio only as MP3, M4A, Opus, FLAC or WAV.</p></div>
+        <div class="feature"><h3>Browser button</h3><p>An extension for Chrome, Edge, Brave, Opera and Vivaldi: toolbar button, right-click menu and Alt+Shift+D.</p></div>
+        <div class="feature"><h3>Clipboard monitor</h3><p>Copy a video link anywhere and a small popup offers to download it.</p></div>
+        <div class="feature"><h3>Playlists</h3><p>Open a playlist, tick the items you want, and each one becomes its own download.</p></div>
+        <div class="feature"><h3>Reliable</h3><p>Fetches streams in parallel pieces and retries automatically after network hiccups.</p></div>
+        <div class="feature"><h3>Studio</h3><p>A library with rights tracking, trim and 9:16 for Shorts and Reels, and publishing to YouTube, Instagram, Facebook, TikTok, LinkedIn and X.</p></div>
+        <div class="feature"><h3>Discover</h3><p>Follow creators and topics, and get an alert when one of their posts starts going viral.</p></div>
+        <div class="feature"><h3>Feels at home</h3><p>System tray, notifications, start with Windows, dark and light themes, drag and drop, Ctrl+V to add.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>Screenshots</h2><p class="muted">Click a picture to enlarge it.</p></div>
+      <div class="gallery">
+        <button><img src="assets/img/screenshot-01-download-button.png" alt="Download button in the browser" loading="lazy"></button>
+        <button><img src="assets/img/screenshot-02-quick-menu.png" alt="Quick menu of the browser extension" loading="lazy"></button>
+        <button><img src="assets/img/screenshot-04-quality-dialog.png" alt="Choosing the quality" loading="lazy"></button>
+        <button><img src="assets/img/screenshot-03-feeds.png" alt="Discover feeds" loading="lazy"></button>
+        <button><img src="assets/img/screenshot-05-download-manager.png" alt="Download manager" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="download">
+    <div class="wrap">
+      <div class="section-head"><h2>Download ClipHarbor</h2><p class="muted">Version {{v:clipharbor}} · Windows 10 and 11, 64-bit</p></div>
+      <div class="download-box">
+        <div class="option best">
+          <h3>Installer</h3>
+          <p class="muted small" style="margin:0">Installs for your user only, so no admin prompt. ffmpeg and Deno are included, so HD video, MP3 and full site support work straight away.</p>
+          {{dl:clipharbor|setup|Download for Windows|btn-harbor}}
+          <ul class="spec">
+            <li>System <b>Windows 10 or 11 (64-bit)</b></li>
+            <li>Price <b>Free</b></li>
+          </ul>
+        </div>
+        <div class="option">
+          <h3>Add the browser button</h3>
+          <ol class="muted small" style="margin:0;padding-left:18px">
+            <li>Open <b>chrome://extensions</b> (or <b>edge://extensions</b>) and turn on <b>Developer mode</b>.</li>
+            <li>Click <b>Load unpacked</b> and pick the <b>browser_extension</b> folder. Find it in Start menu → ClipHarbor → <i>Browser extension folder</i>.</li>
+            <li>Pin the ClipHarbor icon. Keep the app running; it only listens on your own PC.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note warn">
+        <h3 style="margin-bottom:6px">Use it responsibly</h3>
+        <p>Download only videos you own, videos licensed for download (for example Creative Commons), or videos whose creator gave you permission. Many sites' terms restrict downloading, and re-uploading other people's videos can break copyright law and get your accounts banned. ClipHarbor's Studio blocks publishing of clips that aren't marked as cleared.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap faq">
+      <h2>Questions</h2>
+      <details><summary>Which sites does it support?</summary><p>More than 1,800, through the yt-dlp engine, plus direct links to media files such as .mp4, .m3u8 and .mp3. When a site changes, update the engine from the Components page without reinstalling.</p></details>
+      <details><summary>Why is the installer so big?</summary><p>It includes ffmpeg (for HD video and MP3 conversion) and Deno, so everything works offline right after installing.</p></details>
+      <details><summary>Windows says "Windows protected your PC". Is it safe?</summary><p>That SmartScreen message appears for new apps that haven't been downloaded by many people yet. Click <b>More info</b> and then <b>Run anyway</b>.</p></details>
+      <details><summary>Can it download private or members-only videos?</summary><p>Only content your own account can already watch: ClipHarbor can use your browser's cookies so it sees what you see. It can't get around paywalls or DRM.</p></details>
+      <details><summary>Where are my downloads and settings?</summary><p>Files go to the folder you choose (Downloads\ClipHarbor by default). The download list is kept in %LOCALAPPDATA%\ClipHarbor and settings in %APPDATA%\ClipHarbor.</p></details>
+    </div>
+  </section>

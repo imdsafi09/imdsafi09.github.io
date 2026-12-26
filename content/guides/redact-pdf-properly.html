@@ -1,0 +1,43 @@
+<!--{"title": "How to redact a PDF properly – {{site}}", "desc": "Drawing black boxes over a PDF doesn't remove the text underneath. Here's how to redact a PDF so the information is really gone.", "theme": "", "main": "", "nav": "guides/index.html"}-->
+  <article class="article">
+    <h1>How to redact a PDF properly</h1>
+    <p class="meta">PDF guide · 5 minute read</p>
+
+    <p>Before you share a document you often need to hide something: an ID number, a bank account, a client's name. The obvious way is to draw a black rectangle over it. <b>That doesn't work.</b> The text is still in the file underneath the box. Anyone can select it, copy it or search for it.</p>
+    <p>Real redaction deletes the text, images and drawings in the marked area and leaves a black box in their place. Here's how to do it with <a href="../folio-pdf-studio.html">Folio PDF Studio</a>, offline.</p>
+
+    <h2>1. Mark what should go</h2>
+    <p>Choose the <b>Mark for redaction</b> tool, then drag across the text you want to remove, or drag a box around a picture, a signature or any area of the page. Marked areas are shown but nothing is deleted yet, so you can review them.</p>
+    <p>To find every occurrence of a word or number, use <b>Protect → Find text to redact</b>. Type the text, and Folio marks all matches in the document for you.</p>
+
+    <figure>
+      <img src="../assets/img/04_redact_protect.png" alt="Redaction marks and password protection in Folio PDF Studio" loading="lazy">
+      <figcaption>Review the marked areas before you apply them.</figcaption>
+    </figure>
+
+    <h2>2. Apply the redactions</h2>
+    <p>When everything is marked, choose <b>Protect → Apply redactions</b>. This is the step that actually removes the content. It can't be undone after you save, so check the marks carefully first.</p>
+
+    <h2>3. Remove hidden information</h2>
+    <p>A PDF can carry more than what's on the page: the author's name, earlier titles, attachments, comments, form data or scripts. Choose <b>Protect → Remove hidden information</b> to clean these out before sharing.</p>
+
+    <h2>4. Save as a new file and check it</h2>
+    <ol>
+      <li>Save the result under a new name with <b>File → Save as</b>, so the original stays with you.</li>
+      <li>Open the new file and try to select or search for the redacted words. Nothing should be found.</li>
+      <li>Optionally add a password under <b>Protect</b> if only certain people should open it.</li>
+    </ol>
+
+    <h2>Quick checklist</h2>
+    <ul>
+      <li>Never use plain black boxes, highlighting or white rectangles to hide information.</li>
+      <li>Search the whole document for names and numbers, including headers, footers and tables.</li>
+      <li>Remember that scanned pages are images: mark the area with a box, or run OCR first so the search can find text.</li>
+      <li>Always check the saved file, not the one still open in the editor.</li>
+    </ul>
+
+    <div class="support" style="margin-top:36px">
+      <div><h3 style="margin:0 0 4px">Try Folio PDF Studio</h3><p>True redaction, passwords and metadata cleanup, all on your PC.</p></div>
+      <a class="btn btn-folio" href="../folio-pdf-studio.html#download">Download</a>
+    </div>
+  </article>

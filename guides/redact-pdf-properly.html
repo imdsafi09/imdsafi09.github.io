@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to redact a PDF properly – Imad Tools</title>
+  <meta name="description" content="Drawing black boxes over a PDF doesn't remove the text underneath. Here's how to redact a PDF so the information is really gone.">
+  <link rel="canonical" href="https://imdsafi09.github.io/guides/redact-pdf-properly.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How to redact a PDF properly – Imad Tools">
+  <meta property="og:description" content="Drawing black boxes over a PDF doesn't remove the text underneath. Here's how to redact a PDF so the information is really gone.">
+  <meta property="og:url" content="https://imdsafi09.github.io/guides/redact-pdf-properly.html">
+  <meta property="og:image" content="https://imdsafi09.github.io/assets/img/latex-journal-editor.webp">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/site-icon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="side">
+  <div class="side-top">
+    <a class="logo" href="../index.html"><img src="../assets/img/site-icon.svg" alt="" width="40" height="40"><span>Imad Tools</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav id="menu" aria-label="Main menu">
+      <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../download.html">Download</a></li>
+      </ul>
+      <h2>Desktop apps</h2>
+      <ul>
+      <li><a href="../latex-journal-editor.html">LaTeX Journal Editor</a></li>
+      <li><a href="../folio-pdf-studio.html">Folio PDF Studio</a></li>
+      <li><a href="../clipharbor.html">ClipHarbor</a></li>
+      </ul>
+      <h2>Robotics</h2>
+      <ul>
+      <li><a href="../robotics.html">Robotics tools</a></li>
+      <li><a href="https://imdsafi09.github.io/frames-to-fetch/">Robotics course</a></li>
+      </ul>
+      <h2>More</h2>
+      <ul>
+      <li><a href="../guides/index.html" aria-current="page">Guides</a></li>
+      <li><a href="../about.html">About</a></li>
+      </ul>
+    <button class="theme-btn" type="button">Light or dark</button>
+  </nav>
+</header>
+<div class="page">
+<main id="main">
+  <article class="article">
+    <h1>How to redact a PDF properly</h1>
+    <p class="meta">PDF guide · 5 minute read</p>
+
+    <p>Before you share a document you often need to hide something: an ID number, a bank account, a client's name. The obvious way is to draw a black rectangle over it. <b>That doesn't work.</b> The text is still in the file underneath the box. Anyone can select it, copy it or search for it.</p>
+    <p>Real redaction deletes the text, images and drawings in the marked area and leaves a black box in their place. Here's how to do it with <a href="../folio-pdf-studio.html">Folio PDF Studio</a>, offline.</p>
+
+    <h2>1. Mark what should go</h2>
+    <p>Choose the <b>Mark for redaction</b> tool, then drag across the text you want to remove, or drag a box around a picture, a signature or any area of the page. Marked areas are shown but nothing is deleted yet, so you can review them.</p>
+    <p>To find every occurrence of a word or number, use <b>Protect → Find text to redact</b>. Type the text, and Folio marks all matches in the document for you.</p>
+
+    <figure>
+      <img src="../assets/img/04_redact_protect.png" alt="Redaction marks and password protection in Folio PDF Studio" loading="lazy" width="1920" height="1080">
+      <figcaption>Review the marked areas before you apply them.</figcaption>
+    </figure>
+
+    <h2>2. Apply the redactions</h2>
+    <p>When everything is marked, choose <b>Protect → Apply redactions</b>. This is the step that actually removes the content. It can't be undone after you save, so check the marks carefully first.</p>
+
+    <h2>3. Remove hidden information</h2>
+    <p>A PDF can carry more than what's on the page: the author's name, earlier titles, attachments, comments, form data or scripts. Choose <b>Protect → Remove hidden information</b> to clean these out before sharing.</p>
+
+    <h2>4. Save as a new file and check it</h2>
+    <ol>
+      <li>Save the result under a new name with <b>File → Save as</b>, so the original stays with you.</li>
+      <li>Open the new file and try to select or search for the redacted words. Nothing should be found.</li>
+      <li>Optionally add a password under <b>Protect</b> if only certain people should open it.</li>
+    </ol>
+
+    <h2>Quick checklist</h2>
+    <ul>
+      <li>Never use plain black boxes, highlighting or white rectangles to hide information.</li>
+      <li>Search the whole document for names and numbers, including headers, footers and tables.</li>
+      <li>Remember that scanned pages are images: mark the area with a box, or run OCR first so the search can find text.</li>
+      <li>Always check the saved file, not the one still open in the editor.</li>
+    </ul>
+
+    <div class="support" style="margin-top:36px">
+      <div><h3 style="margin:0 0 4px">Try Folio PDF Studio</h3><p>True redaction, passwords and metadata cleanup, all on your PC.</p></div>
+      <a class="btn btn-folio" href="../folio-pdf-studio.html#download">Download</a>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="https://github.com/imdsafi09">GitHub</a> <a href="../about.html">About and contact</a> <a href="../privacy.html">Privacy</a> <a href="../terms.html">Terms of use</a></p>
+    <p>Imad Tools is not connected with Microsoft, the LaTeX Project, Open Robotics or any publisher. Their names belong to them.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>
